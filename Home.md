@@ -1,1 +1,1 @@
-Welcome to the secqb.github.io wiki!
+# [secqb.github.io](secqb.github.io)
